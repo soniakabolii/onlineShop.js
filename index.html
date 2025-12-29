@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="CSS/style.css">
+<body>
+
+
+    <div class="intro">
+        <div class="logo-header">
+            <h1 class="logo">
+                This is Louis Vuitton 
+            </h1>
+        </div>
+        <div class="logo-brand">
+            <!-- <img src="logo/image-1.png" alt=""> -->
+        </div>
+    </div>
+
+
+    <div class="container">
+        <header class="menu">
+
+            <div class="dropdown">
+                <i onclick="myFunction()" class="dropbtn fa fa-bars"></i>
+                    <div id="myDropdown" class="dropdown-content">
+                        <input type="text" placeholder="Search.." id="myInput" onkeyup="filterFunction()">
+                        <a href="#Gift">Gift</a>
+                        <a href="#New">New</a>
+                        <a href="#Bags">Bags and Small Leather Goods</a>
+                        <a href="#Women">Women</a>
+                        <a href="#Men">Men</a>
+                        <a href="#Jewelry">Jewelry</a>
+                        <a href="#Watches">Watches</a>
+                        <a href="#Perfumes">Perfumes</a>
+                        <a href="#Services">Services</a>
+                        <a href="#Maison">The Maison Louis Vuitton</a>
+                    </div>
+            </div>
+
+            <a href="">Menu</a>
+
+            <h1>LOUIS VUITTON</h1>
+
+            <a href="">Product</a>
+
+
+            <i class="fa fa-heart-o"></i>
+            <i class="fa fa-user-o" id="user"></i>
+        </header>
+
+        <div id="login-form">
+            <div id="form-contant"> 
+                <p>Welcome To Louis Vuitton !</p>
+                <pre>Tell us your Name</pre>
+                <input type="text" placeholder="" id="inp"><br>
+                <button id="finnish">Click</button>
+            </div>
+
+        </div>
+
+        <!------------------->
+
+        <section class="trends">
+
+            <div class="slides">
+                <div class="numbertext">1 / 3</div>
+                <div class="image">
+                    <img src="img/desat-boy.jpg" alt="">
+                </div>
+                <div class="caption">Fall-Winter 2024</div>
+            </div>
+
+            <div class="slides" >
+                <div class="numbertext">2 / 3</div>
+                <div class="image">
+                    <img src="img/PUSH2_MONTSOURIS_US_DI3.jpg" alt="">
+                </div>
+                <div class="caption">Fall-Winter 2024</div>
+            </div>
+
+            <div class="slides" >
+                <div class="numbertext">3 / 3</div>
+                <div class="image">
+                    <img src="img/Women_FW24_Preorders_WW_HP_Push_20240726_DI3.webp" alt="">
+                </div>
+                <div class="caption">Fall-Winter 2024</div>
+            </div>
+
+            <a class="fa fa-caret-left prev" onclick="plusIndex(-1)"></a>
+            <a class="fa fa-caret-right next" onclick="plusIndex(+1)"></a>
+
+            <div class="slider-dots">
+                <span class="dot act" onclick="dotSlide(1)"></span>
+                <span class="dot" onclick="dotSlide(2)"></span>
+                <span class="dot" onclick="dotSlide(3)"></span>
+            </div>
+
+        </section>
+
+        <!-------------------->
+        <div class="selection">
+            <p>Explore a Selection of the Maison's Creations</p>
+        </div>
+
+        <!-------------------->
+
+        <section class="products">
+            <div class="product">
+                <img id="change-wallet" class="img-tran"  src="product/Women_SLG_WW_HP_Category_Push_V20240726_DII.webp" alt="">
+                <p>Women's Bags</p>
+            </div>
+
+
+            <div class="product">
+                <img id="change-shoes" class="img-tran"  src="product/Men_Shoes_Sneakers_WW_HP_Category_Push_20240425_DII.webp" alt="">
+                <p>Woman's Sunglass</p>
+            </div>
+
+
+            <div class="product">
+                <img id="change-smallwal" class="img-tran"  src="product/Men_SLG_WW_HP_Category_Push_20240425_DII.webp" alt="">
+                <p>Woman's Small Leather Gods</p>
+            </div>
+
+
+            <div class="product">
+                <img id="change-perfume" class="img-tran"  src="product/Perfumes_LV_Lovers_WW_HP_Category_DII.webp" alt="">
+                <p>Women's Shoes</p>
+            </div>
+
+
+            <div class="product">
+                <img id="change"  src="product/Women_Bags_WW_HP_Category_Push_20240712_DII.webp" alt="">
+                <p>Men's Bags</p>
+            </div>
+
+
+            <div class="product">
+                <img id="change" src="product/Women_FashionJewelry_Category_Push_20240425_DII.webp" alt="">
+                <p>Men's Belts</p>
+            </div>
+
+
+            <div class="product">
+                <img id="change" src="product/Women_Shoes_WW_HP_Category_Push_20240712_DII.webp" alt="">
+                <p>Men's Fragrances </p>
+            </div>
+
+
+            <div class="product">
+                <img id="change" src="product/Women_SLG_WW_HP_Category_Push_V20240726_DII.webp" alt="">
+                <p>Men's Small Leather Goods</p>
+            </div>
+
+        </section>
+
+        <!-------------------->
+
+        <section class="seccond-part">
+            <pre>Women</pre>
+            <p>New Iconic Bags</p>
+            <a href="">Explore Now</a>
+        </section>
+
+        <!--------------------->
+
+        <div class="mid-pic hover-box">
+        </div>
+
+        <section class="bag-part">
+
+            <div class="bag-pic">
+                <img src="bags/louis-vuitton-montsouris-mini--M11199_PM2_Front view.jpg" alt="" id="imgs1">
+                <i class="fa fa-heart-o"></i>
+                <p>Montsouris Mini</p>
+                <pre>$2,910.00</pre>
+            </div>
+            <div class="bag-pic">
+                <img src="bags/louis-vuitton-nano-innnnnM83298_PM2_Front view.jpg" alt="" id="imgs2">
+                <i class="fa fa-heart-o"></i>
+                <p>Montsouris Mini</p>
+                <pre>$2,910.00</pre>
+            </div>
+            <div class="bag-pic">
+                <img src="bags/ff_Front view.jpg" alt="" id="imgs3">
+                <i class="fa fa-heart-o"></i>
+                <p>Montsouris Mini</p>
+                <pre>$2,910.00</pre>
+            </div>
+            <div class="bag-pic">
+                <img src="bags/louis-vuitton-babylone-tote-pm--M11394_PM2_Front view.jpg" alt="" id="imgs4">
+                <i class="fa fa-heart-o"></i>
+                <p>Montsouris Mini</p>
+                <pre>$2,910.00</pre>
+            </div>
+
+        </section>
+
+        <div class="men-women">
+            <p>37th America's Cup Capsule</p>
+            <a href="">Shop Men's</a>
+            <a href="">Shop Women's</a>
+        </div>
+
+        <!---------------------->
+
+        <div class="third-pic">
+        </div>
+
+        <!---------------------->
+
+        <section class="red-part">
+
+            <div class="red-pic">
+                <img src="red product/louis-vuitton-lv-x-ac-monogram-dress--FRDS56EFY610_PM2_Front view.jpg" alt="">
+                <i class="fa fa-heart-o"></i>
+                <p>Montsouris Mini</p>
+                <pre>$2,910.00</pre>
+            </div>
+            <div class="red-pic">
+                <img src="red product/louis-vuitton-monogram-pocket-t-shirt--FRTS47API900_PM2_Front view.jpg" alt="">
+                <i class="fa fa-heart-o"></i>
+                <p>Montsouris Mini</p>
+                <pre>$2,910.00</pre>
+            </div>
+            <div class="red-pic">
+                <img src="red product/louis-vuitton-lv-trainer-sneaker--BR9U2PMI22_PM2_Front view.jpg" alt="">
+                <i class="fa fa-heart-o"></i>
+                <p>Montsouris Mini</p>
+                <pre>$2,910.00</pre>
+            </div>
+            <div class="red-pic">
+                <img src="red product/louis-vuitton-damier-flags-cap--M7683M_PM2_Front view.jpg" alt="">
+                <i class="fa fa-heart-o"></i>
+                <p>Montsouris Mini</p>
+                <pre>$2,910.00</pre>
+            </div>
+            
+        </section>
+
+        <!---------------------->
+
+        <div class="Services">
+            <p>Louis Vuitton Services</p>
+            <pre>All orders are carefully packaged in the Maison's iconic boxes.</pre>
+        </div>
+
+        <!---------------------->
+
+        
+        <section class="Icon-Boxes">
+
+            <div class="parent">
+                <img class="img-open" src="servise img/LV_ContactUs_WW_HP_Services_Push_20240425_DII.jpg" alt="">
+                <p>Services</p>
+            </div>
+
+            <div class="parent">
+                <img class="img-open2" src="servise img/LV_Gifting_WW_HP_Services_Push_20240425_DII.jpg" alt="">
+                <p>Art Of Giffting</p>
+            </div>
+
+            <div class="parent">
+                <img class="img-open3" src="servise img/LV_Personalization_WW_HP_Services_Push_20240425_DII.jpg" alt="">
+                <p>Personalization</p>
+            </div>
+
+        </section>
+
+        <!-- comments -->
+
+
+        <section class="opnion">
+
+            <div class="people-box">
+                <div class="titlee">
+                    <h3>Customers opinion</h3>
+                </div>
+
+                <div class="people-slider">
+
+                    <div class="slid slid1" id="info1">
+                        <p>it was one my best experment of shopping antill love it and use it 
+                            i love Lorem ipsum dolor sit ame. Quos, Facilis aliquam cumque illum dolores hic quam doloremque aut quasi, labore sint numquam minus? </p>
+                        <div class="client-info">
+                            <h3>kylie</h3>
+                            <span>Handbag Buyer</span>
+                        </div>
+                    </div>
+
+                    <div class="slid" id="info2">
+                        <p>it was one my best experment of shopping and after this all years i still love it and use it 
+                            i love this brand Lorem L cupiditate impedit nesciunt. ipsum dolor sit amet consectetur adipisicing elit. Natus perferendis officia obcaecati est eius,
+                             quo nam soluta </p>
+                        <div class="client-info">
+                            <h3>jack</h3>
+                            <span>Shoes Buyer</span>
+                        </div>
+                    </div>
+
+                    <div class="slid" id="info3">
+                        <p>it was one my best experment of shopping and after this all years i still love it and use it 
+                            i love this brand Lorem ipsum dolcing elit. Ipsam dolorem magni dignissimos sint totam asperiores, quo culpa quam aut ea alias porro doloribus explicabo. Natus perferendis officia obcaecati est eius,
+                             quo nam soluta </p>
+                        <div class="client-info">
+                            <h3>Sepideh</h3>
+                            <span>Wallet Buyer</span>
+                        </div>
+                    </div>
+                
+                </div>
+
+                <div class="slider-indicator">
+                    <img src="people/1.jpg" id="pers1" data-id="1" alt="" >
+                    <img src="people/2.jpg" id="pers2" data-id="2" alt="" >
+                    <img src="people/3.jpeg" id="pers3" data-id="3" alt="" >
+                </div>
+
+
+            </div>
+       </section>
+
+       <!-----------about loius vuttion----------->
+
+       <section class="information">
+
+        <div class="information-info">
+            <p>Do you want to know more about LOUIS VUITTON ?</p>
+            <button id="open">Click Here</button>
+        </div>
+
+        <div class="modal-container" id="modal-container">
+            <div class="modal-info">
+                <h3>How it all Began</h3>
+                <p>Louis Vuitton’s heritage as a trunk maker preceded even the founding of the company.</p>
+                <br>
+                <p>It was in 1837 that a 16-year-old Louis Vuitton arrived in Paris by foot and started apprenticing for Monsieur Maréchal. At the time, horse-drawn carriages, boats and trains were the main modes of transportation, and baggage was handled roughly. Travelers called upon craftsmen to pack and protect their individual objects.
+                </p>
+                <br>
+                <p>Louis Vuitton quickly became a  ,  nam explicabo!</p>
+
+                <button id="close">Close</button>
+            </div>
+        </div>
+        
+       </section>
+
+
+       <!---------else we sell---------->
+
+       <br>
+        <h2 style="text-align:center">click to see texture</h2>
+        <br>
+
+    <div class="row">
+        <div class="column">
+            <img src="else img/this.png" style="width:100%" onclick="openModal();currentSlide(1)" class="hover-shadow cursor">
+        </div>
+
+        <div class="column">
+            <img src="else img/that.png" style="width:100%" onclick="openModal();currentSlide(2)" class="hover-shadow cursor">
+        </div>
+
+        <div class="column">
+            <img src="else img/e.png" style="width:100%" onclick="openModal();currentSlide(3)" class="hover-shadow cursor">
+        </div>
+
+        <div class="column">
+            <img src="else img/wal.png" style="width:100%" onclick="openModal();currentSlide(4)" class="hover-shadow cursor">
+        </div>
+
+    </div>
+
+    <div id="myModal" class="modal">
+    <span class="close cursor" onclick="closeModal()">&times;</span>
+        <div class="modal-content">
+
+            <div class="mySlides">
+                <div class="numbertext">1 / 4</div>
+                <img src="else img/thisthis.png" style="width:100%">
+            </div>
+
+            <div class="mySlides">
+                <div class="numbertext">2 / 4</div>
+                <img src="else img/thatthat.png" style="width:100%">
+            </div>
+
+            <div class="mySlides">
+                <div class="numbertext">3 / 4</div>
+                <img src="else img/ee.png" style="width:100%">
+            </div>
+            
+            <div class="mySlides">
+                <div class="numbertext">4 / 4</div>
+                <img src="else img/walwal.png" style="width:100%">
+            </div>
+            
+            <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+            <a class="next" onclick="plusSlides(1)">&#10095;</a>
+
+            <div class="caption-container">
+                <p id="caption"></p>
+            </div>
+
+
+            <div class="column">
+                <img class="demo cursor" src="else img/this.png" style="width:100%" onclick="currentSlide(1)" alt="Nature and sunrise">
+            </div>
+
+            <div class="column">
+                <img class="demo cursor" src="else img/that.png" style="width:100%" onclick="currentSlide(2)" alt="Snow">
+            </div>
+
+            <div class="column">
+                <img class="demo cursor" src="else img/e.png" style="width:100%" onclick="currentSlide(3)" alt="Mountains and fjords">
+            </div>
+
+            <div class="column">
+                <img class="demo cursor" src="else img/wal.png" style="width:100%" onclick="currentSlide(4)" alt="Northern Lights">
+            </div>
+            
+        </div>
+    </div>
+
+
+        <!---------------------->
+
+        <br>
+        <br>
+        <hr class="line">
+        <br>
+
+        <!---------------------->
+        <section class="Help-part">
+            <h3>LOUIS VUITTON</h3>
+
+            <button class="accordion">How can i order ?</button>
+            <div class="panel">
+            <p>Lorem ipsum dolor Lorem ipsum dolor sit, amet consectetur adipisicing elit. Sed hic facere iure voluptates exercitationem deleniti quis, optio inventore magnam tempore 
+                itaque aut incidunt, alias assumenda! Impedit recusandae porro ex est necessitatibus sed exercitationem quod eaque quas officiis delectus vitae dolores ratione reiciendis maiores amet, eum iusto dolore nisi laboriosam labore? Recusandae corporis explicabo fugiat provident eos cumque soluta, aliquid iusto dignissimos corrupti cum natus necessitatibus id sunt omnis laudantium nulla voluptatibus accusantium quos eaque quae.
+                 Tempore quisquam blanditiis reiciendis deserunt debitis necessitatibus qui delectus eum voluptates optio quas fugiat, sequi sint temporibus architecto accusamus ratione expedita quo, nobis id doloribus? sit amet, consectetur adipisicing elit, 
+                sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                 Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+            </div>
+
+            <button class="accordion">What is the material ?</button>
+            <div class="panel">
+            <p>Lorem ipsum dolor Lorem ipsum dolor sit, amet consectetur adipisicing elit. Sed hic facere iure voluptates exercitationem deleniti quis, optio inventore magnam tempore 
+                taque aut incidunt, alias assumenda! Impedit recusandae porro ex est necessitatibus sed exercitationem quod eaque quas officiis delectus vitae dolores ratione reiciendis maiores amet, eum iusto dolore nisi laboriosam labore? Recusandae corporis explicabo fugiat provident eos cumque soluta, aliquid iusto dignissimos corrupti cum natus necessitatibus id sunt omnis laudantium nulla voluptatibus accusantium quos eaque quae.
+                 Tempore quisquam blanditiis reiciendis deserunt debitis necessitatibus qui delectus eum voluptates optio quas fugiat, sequi sint temporibus architecto accusamus ratione expedita quo, nobis id doloribus? sit amet, consectetur adipisicing elit,
+                 sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                  Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+            </div>
+
+            <button class="accordion">Help</button>
+            <div class="panel">
+            <p>Lorem ipsum dolor Lorem ipsum dolor sit, amet consectetur adipisicing elit. Sed hic facere iure voluptates exercitationem deleniti quis, optio inventore magnam tempore 
+                itaque aut incidunt, alias assumenda! Impedit recusandae porro ex est necessitatibus sed exercitationem quod eaque quas officiis delectus vitae dolores ratione reiciendis maiores amet, eum iusto dolore nisi laboriosam labore? Recusandae corporis explicabo fugiat provident eos cumque soluta, aliquid iusto dignissimos corrupti cum natus necessitatibus id sunt omnis laudantium nulla voluptatibus accusantium quos eaque quae.
+                 Tempore quisquam blanditiis reiciendis deserunt debitis necessitatibus qui delectus eum voluptates optio quas fugiat, sequi sint temporibus architecto accusamus ratione expedita quo, nobis id doloribus? sit amet, consectetur adipisicing elit,
+                 sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                  Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+            </div>
+
+        </section>
+
+
+
+
+    </div>
+
+
+    <script src="javaScript/script.js"></script>
+</body>
+</html>
